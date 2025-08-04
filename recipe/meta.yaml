@@ -26,7 +26,7 @@ test:
     - t/unit
   requires:
     - pip
-    - pytest
+    - pytest >=7.2
   imports:
     - vine
   commands:
@@ -34,8 +34,8 @@ test:
     - pytest -v t/unit
 
 about:
-  home: http://github.com/celery/vine
-  license: BSD 3-clause
+  home: https://github.com/celery/vine
+  license: BSD-3-Clause
   license_family: BSD
   license_file: LICENSE
   summary: Python promises
@@ -44,7 +44,7 @@ about:
     for promise of a value and lazy evaluation. The biggest upside for this
     is that everything in a promise can also be a promise, e.g. filters,
     callbacks and errbacks can all be promises.
-  doc_url: http://vine.readthedocs.io/
+  doc_url: https://vine.readthedocs.io/
   dev_url: https://github.com/celery/vine
 
 extra:
